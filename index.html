@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personagens de Dragon Ball</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #f7931e; /* Laranja mais vibrante */
+            --secondary-color: #00005a; /* Azul marinho escuro */
+            --background-color: #ffffff; 
+            --text-color: #1a1a1a; /* Texto mais escuro */
+            --card-background: #fdf5e6; /* Creme claro para os cards */
+            --border-color: #e53e3e; /* Vermelho mais intenso */
+        }
+
+        body.dark-theme {
+            --background-color: #1a1a1a;
+            --text-color: #f0f0f0;
+            --card-background: #2c2c2c;
+            --border-color: #ff6347;
+            --primary-color: #f7931e;
+            --secondary-color: #f0f0f0;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            margin: 0;
+            transition: background-color 0.3s, color 0.3s;
+            letter-spacing: 0.5px;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px;
+            background-color: var(--primary-color);
+            color: var(--secondary-color);
+            border-bottom: 5px solid var(--border-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        h1 {
+            font-family: 'Bangers', sans-serif;
+            font-size: 3em;
+            margin: 0;
+            color: var(--secondary-color);
+            width: 100%;
+            letter-spacing: 2px;
+        }
+
+        #theme-toggle {
+            padding: 10px 20px;
+            border: none;
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 1em;
+            margin-top: 10px;
+            transition: background-color 0.3s, color 0.3s, transform 0.1s;
+        }
+        
+        #theme-toggle:hover {
+            background-color: var(--primary-color);
+            color: var(--secondary-color);
+        }
+
+        #theme-toggle:active {
+            transform: scale(0.98);
+            box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 40px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        h2 {
+            font-family: 'Bangers', sans-serif;
+            width: 100%;
+            text-align: center;
+            font-size: 2em;
+            color: var(--border-color);
+            margin-bottom: 20px;
+            letter-spacing: 1.5px;
+        }
+
+        h3 {
+            font-family: 'Bangers', sans-serif;
+            font-size: 1.5em;
+            color: var(--secondary-color);
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        .character-card {
+            background-color: var(--card-background);
+            border: 3px solid var(--border-color);
+            border-radius: 15px;
+            padding: 15px;
+            width: 300px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .character-card:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            max-width: 250px;
+            display: block;
+            margin: auto;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: var(--primary-color);
+            color: var(--secondary-color);
+            border-top: 5px solid var(--border-color);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Personagens de Dragon Ball</h1>
+        <button id="theme-toggle">Alternar Tema</button>
+    </header>
+    <main>
+        <section>
+            <h2>Vilões</h2>
+            <div class="character-card">
+                <h3>Freeza</h3>
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3NH0RyalRfVyXuHAWj8DcoSfjk8VU9QATyuyt16ff8mPnDLGFpMCeuXIVacwOvT17aHaLIn_vKT5SZHX1z259athrUXRy-dqGMaInhjVvQTCqEQfs8YHDxO4zTrYXgGsEq6HnLinMrps/s1600/Frieza_Final-Form.png" alt="Freeza">
+            </div>
+            <div class="character-card">
+                <h3>Cell</h3>
+                <img src="https://dragonball.guru/wp-content/uploads/2021/03/SeekPng.com_dbz-aura-png_1978081-e1619044254898-400x400.png" alt="Cell">
+            </div>
+            <div class="character-card">
+                <h3>Kid Buu</h3>
+                <img src="https://cdn.dashfight.com/633c2257e75c9606b7c34e31549495562c2191ed.png" alt="Kid Buu">
+            </div>
+        </section>
+        <section>
+            <h2>Heróis</h2>
+            <div class="character-card">
+                <h3>Goku</h3>
+                <img src="https://dragonball.guru/wp-content/uploads/2021/03/goku-profile-e1616173641804-400x400.png" alt="Goku">
+            </div>
+            <div class="character-card">
+                <h3>Vegeta</h3>
+                <img src="https://dragonball.guru/wp-content/uploads/2021/03/vegeta-profile-400x400.png" alt="Vegeta">
+            </div>
+            <div class="character-card">
+                <h3>Piccolo</h3>
+                <img src="https://upload.wikimedia.org/wikipedia/en/0/00/Piccolo_Dragon_Ball.png" alt="Piccolo">
+            </div>
+        </section>
+        <section>
+            <h2>Outros Personagens</h2>
+            <div class="character-card">
+                <h3>Kuririn</h3>
+                <img src="https://alemdatorre.wordpress.com/wp-content/uploads/2014/07/15-kuririn_dragon_ball_classic_by_saigoh.png" alt="Kuririn">
+            </div>
+            <div class="character-card">
+                <h3>Chi-Chi</h3>
+                <img src="https://www.giantbomb.com/a/uploads/scale_medium/3/34651/3471471-5950482682-latest.png" alt="Chi-Chi">
+            </div>
+            <div class="character-card">
+                <h3>Mr. Satan</h3>
+                <img src="https://e.snmc.io/lk/l/x/c5334bf7ffaca0e179fa61298ab1026b/9365762" alt="Mr. Satan">
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Personagens de Dragon Ball. Todos os direitos reservados.</p>
+    </footer>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const themeToggle = document.getElementById('theme-toggle');
+            const body = document.body;
+            
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme) {
+                body.classList.add(savedTheme);
+            } else {
+                body.classList.add('light-theme');
+            }
+
+            themeToggle.addEventListener('click', () => {
+                if (body.classList.contains('light-theme')) {
+                    body.classList.remove('light-theme');
+                    body.classList.add('dark-theme');
+                    localStorage.setItem('theme', 'dark-theme');
+                } else {
+                    body.classList.remove('dark-theme');
+                    body.classList.add('light-theme');
+                    localStorage.setItem('theme', 'light-theme');
+                }
+            });
+            
+            const characterCards = document.querySelectorAll('.character-card');
+            characterCards.forEach(card => {
+                card.addEventListener('click', () => {
+                    card.classList.toggle('expanded');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
